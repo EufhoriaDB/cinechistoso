@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>LO PEOR DE LO PEOR</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🎬 LO PEOR DE LO PEOR</h1>
+
+</header>
+
+<section id="pantalla1" class="pantalla activa">
+
+<h2>Seleccione Película</h2>
+
+<div class="peliculas">
+
+<div class="card pelicula" data-pelicula="Platakong">
+
+<img src="img/platakong.png">
+
+<h3>Platakong</h3>
+
+<p>1h 38m | TE</p>
+
+</div>
+
+<div class="card pelicula" data-pelicula="Bonifacio">
+
+<img src="img/bonifacio.png">
+
+<h3>Bonifacio el Curioso</h3>
+
+<p>1h 52m | +13</p>
+
+</div>
+
+<div class="card pelicula" data-pelicula="AyComoSufro">
+
+<img src="img/sufro.png">
+
+<h3>Ay Como Sufro</h3>
+
+<p>2h 05m | +14</p>
+
+</div>
+
+</div>
+
+<div class="descripcion">
+
+<p id="descripcion">
+
+Seleccione una película
+
+</p>
+
+</div>
+
+<select id="horario">
+
+<option>Seleccione horario</option>
+
+</select>
+
+<button id="btnAsientos">
+
+Ir a Asientos
+
+</button>
+
+</section>
+
+<section id="pantalla2" class="pantalla">
+
+<h2>Seleccionar Asientos</h2>
+
+<div id="sala" class="sala"></div>
+
+<button id="btnResumen">
+
+Ver Resumen
+
+</button>
+
+</section>
+
+<section id="pantalla3" class="pantalla">
+
+<h2>Resumen Compra</h2>
+
+<div class="resumen">
+
+<p>Película: <span id="resPelicula">-</span></p>
+
+<p>Horario: <span id="resHorario">-</span></p>
+
+<p>Entradas: <span id="resCantidad">0</span></p>
+
+<p>Total: $<span id="resTotal">0</span></p>
+
+</div>
+
+<button id="btnCupon">
+
+Ir a Cupones
+
+</button>
+
+</section>
+
+<section id="pantalla4" class="pantalla">
+
+<h2>Cupón de Descuento</h2>
+
+<div class="cupon-box">
+
+<button id="mostrarCupon">
+
+TENGO UN CUPÓN
+
+</button>
+
+<div id="zonaCupon">
+
+<input type="text" id="codigoCupon" placeholder="Ingrese cupón">
+
+<button id="aplicarCupon">
+
+Aplicar Cupón
+
+</button>
+
+<p id="mensajeCupon"></p>
+
+</div>
+
+<h3>
+
+Total Actual: $
+
+<span id="totalCupon">
+
+0
+
+</span>
+
+</h3>
+
+</div>
+
+<button id="btnIrPago">
+
+Continuar al Pago
+
+</button>
+
+</section>
+
+<section id="pantalla5" class="pantalla">
+
+<h2>Pago</h2>
+
+<form id="formPago">
+
+<input type="text" id="nombre" placeholder="Nombre completo">
+
+<input type="email" id="correo" placeholder="Correo">
+
+<input type="text" maxlength="16" id="tarjeta" placeholder="Tarjeta 16 dígitos">
+
+<input type="text" maxlength="3" id="cvv" placeholder="CVV">
+
+<label>Fecha vencimiento</label>
+
+<input type="month" id="caducidad">
+
+<button>Pagar</button>
+
+</form>
+
+</section>
+
+<script src="funciones.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
